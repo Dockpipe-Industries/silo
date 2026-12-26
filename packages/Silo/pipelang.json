@@ -1,0 +1,21 @@
+{
+  "protocol": "pipelang.packages.v1",
+  "package": {
+    "name": "Silo",
+    "version": "0.1.0",
+    "description": "Cross-platform workload isolation for PipeLang.",
+    "authors": [
+      "Silo contributors"
+    ],
+    "license": "Apache-2.0",
+    "repository": "https://github.com/Dockpipe-Industries/silo",
+    "keywords": [
+      "containers",
+      "isolation"
+    ],
+    "readme": "README.md"
+  },
+  "registry": "pipelang-production",
+  "sdk_sha256": "e394c37f5ae7a09758ad5fe6941f278166b141dbf740491bd77d670572a7cc58",
+  "dependencies": []
+}

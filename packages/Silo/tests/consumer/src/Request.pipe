@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+module SiloExample;
+
+/// <summary>Fixture input for checking the installed SDK on each host.</summary>
+public Record Request {
+    public string Executable;
+    public int TimeoutMilliseconds;
+}
